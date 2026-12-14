@@ -1,0 +1,1 @@
+{ "name": "PIXELAZO", "short_name": "PIXELAZO", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#120a1a", "theme_color": "#120a1a", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
